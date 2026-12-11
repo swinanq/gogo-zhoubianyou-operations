@@ -1,0 +1,10 @@
+.env
+.env.*
+*.log
+__pycache__/
+node_modules/
+.wrangler/
+*.pem
+*.key
+credentials*
+*secret*

@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-12-11T01:05:39.573Z",
+  "base_url": "https://cloud.dify.ai",
+  "include_secret": false,
+  "app_count": 1,
+  "files": [
+    {
+      "app_id": "41483dba-1bc1-4c95-b2ce-79ea906f904d",
+      "name": "gogo周边游客服",
+      "mode": "advanced-chat",
+      "file": "gogo-41483dba-1bc1-4c95-b2ce-79ea906f904d.yml"
+    }
+  ]
+}
